@@ -8,7 +8,7 @@ I started in web development, front end and back end, and moved to AI and data s
 
 ## Selected work
 
-- **UniGate** — graduation project, a university management platform built by a team. Angular front end, ASP.NET Core and SQL Server back end, AI features, Stripe payments. I built the front end, the AI part, the front-to-back integration, worked on the server side, and proposed UI/UX direction.
+- **[UniGate](https://github.com/BelalAwadallah/unigate-case-study)** — graduation project, a university management platform built by a team. Angular front end, ASP.NET Core and SQL Server back end, AI features, Stripe payments. I built the front end, the AI part, the front-to-back integration, worked on the server side, and proposed UI/UX direction.
 - **[ml-coursework](https://github.com/BelalAwadallah/ml-coursework)** — AI & ML diploma work: a full regression pipeline (preprocessing, EDA, scaling, linear regression), EDA and SMOTE on an imbalanced medical dataset, data cleaning, NumPy and pandas practice.
 - **[portfolio](https://github.com/BelalAwadallah/portfolio)** — my portfolio site, built in Angular 21 with Tailwind, live at [portfolio-sepia-seven-705a6at3j8.vercel.app](https://portfolio-sepia-seven-705a6at3j8.vercel.app).
 - **[kids-cognitive-app](https://github.com/BelalAwadallah/kids-cognitive-app)** — React and Vite learning app for children, in Arabic.
